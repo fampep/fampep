@@ -1,18 +1,35 @@
-# AniFuse
+# About me
 
-An anime and manga app for Android phones and Android TV. Open source, no ads, no tracking.
+I build AniFuse, an open-source anime and manga app for Android phones and Android TV, along with the services behind it.
 
-## Download
+Most of my work is in Kotlin and Jetpack Compose on the Android side, Go and PostgreSQL for the account service, and plain JavaScript for the website. I care about apps that are fast, readable and honest about what they do.
 
-The latest APK is on the releases page:
+## Stats
 
-- [AniFuse releases](https://github.com/fampep/anifuse-releases/releases)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=fampep&show_icons=true&hide_border=true)
 
-Every build is signed and published with its checksum. Stable cuts are marked as full releases, and development builds are marked as pre-releases.
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fampep&layout=compact&hide_border=true)
 
-Requirements: Android 8.0 or newer on a phone. The TV build pairs with the phone app by QR code.
+![Commit streak](https://streak-stats.demolab.com?user=fampep&hide_border=true)
 
-## What it does
+## What I work with
+
+- **Languages:** Kotlin, Go, JavaScript, SQL
+- **Android:** Jetpack Compose, Media3, Room, WorkManager
+- **Server:** Go, PostgreSQL, Docker, Caddy
+- **Web:** static HTML, CSS and JavaScript, no framework
+
+## Projects
+
+| Project | What it is | Language |
+|---|---|---|
+| [AniFuse-android](https://github.com/fampep/AniFuse-android) | The Android app: player, manga reader, library and chat | Kotlin |
+| [anifuse-releases](https://github.com/fampep/anifuse-releases) | Published APKs and release notes | |
+| [anikitty.moe](https://anikitty.moe) | The website, with the download page and changelog | JavaScript |
+
+## AniFuse
+
+Download: [releases](https://github.com/fampep/AniFuse-android/releases). Every build is signed and published with its checksum. Stable cuts are full releases and development builds are pre-releases. Android 8.0 or newer on a phone; the TV build pairs with the phone app by QR code.
 
 **Watching**
 - A player with skip intro and outro, playback speed, quality and subtitle controls, and a seek bar with a preview.
@@ -28,7 +45,6 @@ Requirements: Android 8.0 or newer on a phone. The TV build pairs with the phone
 **Library**
 - One library for anime and manga, with a continue shelf, filters, sorting and a merged history.
 - Progress stays on the device and syncs to MyAnimeList when you connect it.
-- Reading progress can be exported and imported.
 
 **Community**
 - A global chat with text, GIFs, reactions and replies, opened from a floating button.
@@ -36,16 +52,6 @@ Requirements: Android 8.0 or newer on a phone. The TV build pairs with the phone
 
 **Android TV**
 - The same app for the TV, driven by the remote, with focus that stays where you left it.
-
-**Settings and accessibility**
-- A settings search, settings backup, an in-app update prompt, and first-run tips.
-- A text size cap, a reduce-transparency switch, and a haptics switch.
-
-## Links
-
-- Website: [anikitty.moe](https://anikitty.moe)
-- Source code: [AniFuse-android](https://github.com/fampep/AniFuse-android)
-- Releases: [anifuse-releases](https://github.com/fampep/anifuse-releases/releases)
 
 ## Notes
 
