@@ -1,10 +1,32 @@
-# About me
+<div align="center">
 
-I build AniFuse, an open-source anime and manga app for Android phones and Android TV, along with the services behind it.
+# fampep
 
-Most of my work is in Kotlin and Jetpack Compose on the Android side, Go and PostgreSQL for the account service, and plain JavaScript for the website. I care about apps that are fast, readable and honest about what they do.
+Building AniFuse: an open-source anime and manga app for Android phones and Android TV.
+
+[Website](https://anikitty.moe) · [App source](https://github.com/fampep/AniFuse-android) · [Releases](https://github.com/fampep/AniFuse-android/releases)
+
+</div>
+
+---
+
+## About me
+
+I build AniFuse and the services behind it. Most of my work is Kotlin and Jetpack Compose on Android, Go and PostgreSQL for the account service, and plain JavaScript for the website. I care about apps that are fast, readable and honest about what they do.
+
+## Tech
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white)
 
 ## Stats
+
+<div align="center">
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=fampep&show_icons=true&hide_border=true)
 
@@ -12,12 +34,7 @@ Most of my work is in Kotlin and Jetpack Compose on the Android side, Go and Pos
 
 ![Commit streak](https://streak-stats.demolab.com?user=fampep&hide_border=true)
 
-## What I work with
-
-- **Languages:** Kotlin, Go, JavaScript, SQL
-- **Android:** Jetpack Compose, Media3, Room, WorkManager
-- **Server:** Go, PostgreSQL, Docker, Caddy
-- **Web:** static HTML, CSS and JavaScript, no framework
+</div>
 
 ## Projects
 
